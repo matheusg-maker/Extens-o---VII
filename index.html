@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extensão VII | Programação Básica em Python</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f5f7;
+      color: #252525;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #20232a;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header strong {
+      color: #ffb347;
+      font-size: 21px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      background: #292d36;
+      color: white;
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    .hero span {
+      color: #ffb347;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin: 14px 0;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      color: #dddddd;
+    }
+
+    .container {
+      width: 84%;
+      max-width: 1100px;
+      margin: 45px auto;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      color: #20232a;
+    }
+
+    .intro {
+      margin-bottom: 35px;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px #00000012;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card-content {
+      padding: 18px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #666;
+      min-height: 45px;
+    }
+
+    .card a, .report-link {
+      display: inline-block;
+      margin-top: 15px;
+      background: #f39a24;
+      color: #20232a;
+      padding: 9px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .report {
+      background: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-top: 45px;
+      box-shadow: 0 3px 12px #00000012;
+    }
+
+    footer {
+      text-align: center;
+      background: #20232a;
+      color: #ddd;
+      padding: 25px;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 29px;
+      }
+
+      .container {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <strong>PYTHON VII</strong>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#aulas">Videoaulas</a>
+      <a href="#relatorio">Relatório</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span>PROJETO DE EXTENSÃO VII</span>
+    <h1>Programação Básica em Python</h1>
+    <p>
+      Um curso introdutório para aprender lógica de programação
+      e os principais fundamentos da linguagem Python, com aulas
+      práticas utilizando o Google Colab.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <section class="intro" id="sobre">
+      <h2>Sobre o curso</h2>
+      <p>
+        O curso foi desenvolvido para pessoas que desejam dar os
+        primeiros passos na programação. O conteúdo apresenta
+        conceitos fundamentais de Python de maneira progressiva,
+        com exemplos e atividades práticas.
+      </p>
+      <p>
+        Ao longo das aulas, são abordados o ambiente Google Colab,
+        comandos básicos, variáveis, tipos de dados, entrada de
+        informações, operadores, estruturas condicionais,
+        repetições e listas. O curso termina com a construção
+        de uma calculadora interativa.
+      </p>
+    </section>
+
+    <section id="aulas">
+      <h2>Videoaulas</h2>
+      <p>Assista às aulas na sequência para acompanhar a evolução do conteúdo.</p>
+
+      <div class="videos">
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/w-5DrfxkWU0/hqdefault.jpg" alt="Introdução ao curso">
+          <div class="card-content">
+            <h3>Introdução – Apresentação do curso</h3>
+            <p>Conheça a proposta e a organização do curso.</p>
+            <a href="https://www.youtube.com/watch?v=w-5DrfxkWU0" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/mYg2DzmJXJo/hqdefault.jpg" alt="Aula 1">
+          <div class="card-content">
+            <h3>Aula 01 – Introdução à programação</h3>
+            <p>Primeiros conceitos de programação e lógica.</p>
+            <a href="https://www.youtube.com/watch?v=mYg2DzmJXJo" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/ZFzM2QNFf9E/hqdefault.jpg" alt="Aula 2">
+          <div class="card-content">
+            <h3>Aula 02 – Conhecendo o Google Colab</h3>
+            <p>Conheça o ambiente utilizado durante o curso.</p>
+            <a href="https://www.youtube.com/watch?v=ZFzM2QNFf9E" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/EpPAMsdrAaw/hqdefault.jpg" alt="Aula 3">
+          <div class="card-content">
+            <h3>Aula 03 – Primeiro programa</h3>
+            <p>Comando print() e utilização de comentários.</p>
+            <a href="https://www.youtube.com/watch?v=EpPAMsdrAaw" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/zNGkrsht56Y/hqdefault.jpg" alt="Aula 4">
+          <div class="card-content">
+            <h3>Aula 04 – Variáveis</h3>
+            <p>Armazenamento e utilização de informações.</p>
+            <a href="https://www.youtube.com/watch?v=zNGkrsht56Y" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/YETjm2oN490/hqdefault.jpg" alt="Aula 5">
+          <div class="card-content">
+            <h3>Aula 05 – Tipos de dados</h3>
+            <p>Strings, inteiros, números decimais e booleanos.</p>
+            <a href="https://www.youtube.com/watch?v=YETjm2oN490" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/xOi4oY-cxjs/hqdefault.jpg" alt="Aula 6">
+          <div class="card-content">
+            <h3>Aula 06 – Entrada de dados</h3>
+            <p>Recebendo informações com input().</p>
+            <a href="https://www.youtube.com/watch?v=xOi4oY-cxjs" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/kGjFnUV_V_c/hqdefault.jpg" alt="Aula 7">
+          <div class="card-content">
+            <h3>Aula 07 – Operadores matemáticos</h3>
+            <p>Operações aritméticas em Python.</p>
+            <a href="https://www.youtube.com/watch?v=kGjFnUV_V_c" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/o8oFUu3iqE0/hqdefault.jpg" alt="Aula 8">
+          <div class="card-content">
+            <h3>Aula 08 – Condicionais</h3>
+            <p>Estruturas if, elif e else.</p>
+            <a href="https://www.youtube.com/watch?v=o8oFUu3iqE0" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/w4UQIScy778/hqdefault.jpg" alt="Aula 9">
+          <div class="card-content">
+            <h3>Aula 09 – Repetições e listas</h3>
+            <p>Estruturas for, while e organização de listas.</p>
+            <a href="https://www.youtube.com/watch?v=w4UQIScy778" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://img.youtube.com/vi/xKKrJyyMOWQ/hqdefault.jpg" alt="Aula 10">
+          <div class="card-content">
+            <h3>Aula 10 – Projeto final</h3>
+            <p>Desenvolvimento de uma calculadora interativa.</p>
+            <a href="https://www.youtube.com/watch?v=xKKrJyyMOWQ" target="_blank">Assistir aula</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="report" id="relatorio">
+      <h2>Relatório do projeto</h2>
+      <p>
+        Consulte o relatório com a descrição do projeto de extensão,
+        seus objetivos, metodologia, conteúdos e atividades realizadas.
+      </p>
+      <a class="report-link" href="documentos/relatorio-extensao-vii.pdf" target="_blank">
+        Abrir relatório em PDF
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Extensão VII – Curso de Programação Básica em Python</p>
+    <p>Material educacional | 2026</p>
+  </footer>
+
+</body>
+</html>
